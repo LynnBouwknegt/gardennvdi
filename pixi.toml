@@ -23,7 +23,7 @@ rasterio = "*"
 
 # ECW feature uses custom wheel with ECW support
 [feature.ecw.pypi-dependencies]
-rasterio = { path = "./rasterio-1.5.0.dev0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl" }
+rasterio = { path = "rasterio-1.5.0.dev0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl" }
 
 [feature.ecw.activation.env]
 GDAL_DATA = "$PIXI_PROJECT_ROOT/.pixi/envs/ecw/share/gdal"
